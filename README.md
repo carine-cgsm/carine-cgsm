@@ -34,8 +34,8 @@
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1400&color=FF2A2A&center=true&vCenter=true&width=620&lines=%24+diagnosticando+incidentes+com+precis%C3%A3o;%24+mantendo+sistemas+web+est%C3%A1veis;%24+integrando+APIs+e+dados+com+seguran%C3%A7a"
-      alt="Diagnóstico de incidentes, sistemas web estáveis e integrações seguras"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1400&color=FF2A2A&center=true&vCenter=true&width=620&lines=%24+desenvolvendo+com+PHP%2C+Laravel+e+React;%24+do+requisito+%C3%A0+implanta%C3%A7%C3%A3o;%24+diagnosticando+incidentes+com+precis%C3%A3o"
+      alt="Desenvolvimento com PHP, Laravel e React, do requisito à implantação, com diagnóstico preciso de incidentes"
     />
   </a>
 </p>
@@ -49,7 +49,7 @@
 
 <!--
   ✏️ EDITAR: sobre, competências, stack, formação e status
-  ficam todos em conteudo.svg (um único fundo preto contínuo).
+  ficam todos em conteudo.svg (incluindo a trajetória) (um único fundo preto contínuo).
   O topo do arquivo explica como editar cada parte.
 -->
-<img src="conteudo.svg" width="100%" alt="Sobre: Desenvolvedora FullStack com experiência em desenvolvimento e manutenção de sistemas web em PHP, JavaScript e SQL. Stack: PHP, JavaScript, Java, PDO, MySQL, SQL Server, REST, JSON, Postman, AJAX, Bootstrap, DataTables, React, Azure, Docker, Git, GitHub, GitLab, VS Code, Chrome DevTools. Formação: Análise e Desenvolvimento de Sistemas (Unisinos, em andamento); Técnico em Informática (QI). Status: aberta a oportunidades em Desenvolvimento de Sistemas." />
+<img src="conteudo.svg" width="100%" alt="Sobre: Desenvolvedora Full Stack com mais de 8 anos em TI (desde 2018), do suporte técnico ao desenvolvimento e à liderança técnica, com PHP, Laravel, JavaScript, React e SQL. Stack: PHP, JavaScript, SQL, HTML, CSS, Laravel, React, Bootstrap, DataTables, MySQL, PostgreSQL, REST, HTTP, JSON, Postman, AJAX, Git, GitHub, Docker, Azure DevOps, VS Code, Chrome DevTools, Active Directory. Trajetória: Credware (2026–atual), Dias do Canto Advogados (2025–2026), Orion Cloud (2024–2025), SYSCAR (2022–2024), Bremen Importadora (2019–2022), Orion Cloud (2018–2019). Formação: Análise e Desenvolvimento de Sistemas (Unisinos, em andamento, 3º semestre); Técnico em Informática (QI). Status: aberta a oportunidades em Desenvolvimento Full Stack, PHP e Laravel." />

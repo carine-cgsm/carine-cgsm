@@ -45,10 +45,10 @@
 
   <!-- Linhas -->
   <text class="linha cmd" x="22" y="64"  style="animation-delay:.3s">$ ./iniciar --perfil carine-gomes</text>
-  <text class="linha"     x="22" y="94"  style="animation-delay:1.0s"><tspan class="ok">[ OK ]</tspan><tspan class="txt"> verificando integridade do sistema</tspan></text>
-  <text class="linha"     x="22" y="116" style="animation-delay:1.6s"><tspan class="ok">[ OK ]</tspan><tspan class="txt"> carregando módulos: php · js · sql · apis</tspan></text>
+  <text class="linha"     x="22" y="94"  style="animation-delay:1.0s"><tspan class="ok">[ OK ]</tspan><tspan class="txt"> carregando módulos: php · laravel · react · sql</tspan></text>
+  <text class="linha"     x="22" y="116" style="animation-delay:1.6s"><tspan class="ok">[ OK ]</tspan><tspan class="txt"> experiência: 8+ anos em ti (desde 2018)</tspan></text>
   <text class="linha"     x="22" y="138" style="animation-delay:2.2s"><tspan class="ok">[ OK ]</tspan><tspan class="txt"> diagnóstico de incidentes: ativo</tspan></text>
-  <text class="linha"     x="22" y="160" style="animation-delay:2.8s"><tspan class="ok">[ OK ]</tspan><tspan class="txt"> canal seguro estabelecido</tspan></text>
+  <text class="linha"     x="22" y="160" style="animation-delay:2.8s"><tspan class="ok">[ OK ]</tspan><tspan class="txt"> ciclo completo: requisitos → implantação</tspan></text>
   <text class="linha final" x="22" y="198" style="animation-delay:3.4s">&gt; sistema pronto. bem-vindo(a).</text>
 
   <!-- Cursor piscando -->
