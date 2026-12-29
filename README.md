@@ -22,7 +22,7 @@
 
 <!-- ✏️ EDITAR: links de contato (troque as URLs) -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/carine-gomes-091a50146"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=FF2A2A" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/carine-gomes-santos/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=FF2A2A" alt="LinkedIn" /></a>
   <a href="mailto:carine.gsm@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=FF2A2A" alt="Email" /></a>
 </p>
 
